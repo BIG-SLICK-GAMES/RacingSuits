@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Modular mobile game engine scaffold for Racing Suits">
+  <title>Racing Suits Mobile Engine</title>
+  <link rel="stylesheet" href="./styles/mobile-game.css">
+</head>
+<body>
+  <div id="phone-template" class="phone-template">
+    <div class="phone-template__viewport">
+      <div id="intro-root" class="intro-root" aria-live="polite"></div>
+      <div id="select-racer-root" class="select-racer-root" aria-live="polite"></div>
+
+      <div id="game-app" class="game-app is-hidden">
+        <canvas id="game-canvas" aria-label="Mobile game canvas"></canvas>
+        <div class="overlay-layer">
+          <section id="hud-root" class="hud-root" aria-live="polite"></section>
+          <section id="bottom-menu-root" class="bottom-menu-root" aria-label="Bottom game menu"></section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
